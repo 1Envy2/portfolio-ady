@@ -24,3 +24,36 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* --- CUSTOM SCROLLBAR ADYATMA PORTFOLIO --- */
+
+/* 1. Area Scrollbar secara keseluruhan */
+::-webkit-scrollbar {
+  width: 6px; /* Sangat tipis dan elegan */
+  height: 6px;
+}
+
+/* 2. Jalur Scrollbar (Track) - Dibuat menyatu dengan Background */
+::-webkit-scrollbar-track {
+  background: #020617; /* Warna dasar yang sama dengan background galaxy kamu */
+}
+
+/* 3. Gagang Scrollbar (Thumb) */
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, transparent, #22d3ee, transparent);
+  border-radius: 20px;
+  border: 1px solid rgba(34, 211, 238, 0.1);
+  transition: all 0.3s ease;
+}
+
+/* 4. Efek Hover pada Gagang (Makin menyala saat disentuh) */
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(to bottom, #0891b2, #22d3ee, #0891b2);
+  box-shadow: 0 0 10px rgba(34, 211, 238, 0.5);
+}
+
+/* 5. Support untuk Firefox (Karena Firefox beda sendiri kodenya) */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #22d3ee #020617;
+}
