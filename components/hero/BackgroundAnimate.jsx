@@ -63,7 +63,6 @@ export default function BackgroundAnimate() {
         className="absolute inset-0 w-full h-full object-cover z-30 opacity-[0.15]"
         style={{ mixBlendMode: "screen" }}
       >
-        <source src="/videos/galaxy.mp4" type="video/mp4" />
       </video>
 
       {/* --- LAYER 4: VIGNETTE & AMBIENT GLOW --- */}
